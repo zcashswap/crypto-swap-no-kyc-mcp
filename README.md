@@ -105,6 +105,13 @@ url = "https://zcashswap.app/mcp"
 }
 ```
 
+**Hermes Agent**: this repository is also an [Agent Plugins](https://agent-plugins.org) 1.0 package (`plugin.json`, `mcp.json` and the skill), so Hermes installs the server and the skill together. The package marks the server as untrusted, so Hermes asks you before each tool call.
+
+```
+hermes plugins install zcashswap/crypto-swap-no-kyc-mcp --no-enable
+hermes plugins enable crypto-swap-no-kyc-mcp
+```
+
 **Clients that only start local servers**: the same server ships as a small stdio bridge on [npm](https://www.npmjs.com/package/crypto-swap-no-kyc-mcp) and [PyPI](https://pypi.org/project/crypto-swap-no-kyc-mcp/). It has no dependencies and passes every message to the address above.
 
 ```json
@@ -143,6 +150,10 @@ Claude Code users can install the server and the skill together as a plugin:
 5. The other coin is paid to the person's own address, usually within minutes, and the status link shows every stage.
 
 The server never holds keys and never moves funds. Creating a swap only opens a deposit address. The rate floats, so the payout follows the rate at the moment the deposit is confirmed. Most swaps finish within minutes; Bitcoin needs about one block and Monero 20 to 40 minutes. ZEC is paid on the Zcash chain itself to a transparent address that starts with `t1`.
+
+## What the server sees
+
+Every tool call goes to `zcashswap.app`, which sees the IP address and User-Agent of the connection and the client name the agent reports. A swap made with `create_swap` is recorded with its coins, amount and status, and the record is deleted twelve months later. The payout address, memo and refund address go to the exchange partner that carries out the swap and are not written to that record. No account, name or email is asked for.
 
 ## Limits
 

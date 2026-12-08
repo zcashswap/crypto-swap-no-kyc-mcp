@@ -1,0 +1,38 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "crypto-swap-no-kyc-mcp",
+  "version": "1.0.0",
+  "description": "Swap crypto with no KYC and no account from your agent: any pair among 600+ coins and tokens on 69 networks, such as BTC, ETH, SOL, USDT, USDC, XMR and ZEC. Coin lookup, minimums, quotes, address checks, swap creation and tracking through the zcash swap MCP server, with the agent skill bundled.",
+  "author": {
+    "name": "zcash swap",
+    "url": "https://zcashswap.app"
+  },
+  "homepage": "https://zcashswap.app",
+  "repository": "https://github.com/zcashswap/crypto-swap-no-kyc-mcp",
+  "license": "MIT",
+  "keywords": [
+    "crypto-swap",
+    "no-kyc",
+    "exchange",
+    "bridge",
+    "cross-chain",
+    "bitcoin",
+    "ethereum",
+    "solana",
+    "usdt",
+    "usdc",
+    "monero",
+    "zcash",
+    "mcp",
+    "agent-skill"
+  ],
+  "extensions": {
+    "com.nousresearch.hermes": {
+      "servers": {
+        "crypto-swap-no-kyc-mcp": {
+          "trust": "untrusted"
+        }
+      }
+    }
+  }
+}
