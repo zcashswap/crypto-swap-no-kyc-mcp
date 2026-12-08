@@ -8,6 +8,8 @@ https://zcashswap.app/mcp
 
 It is listed in the [official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=app.zcashswap) as `app.zcashswap/crypto-swap-no-kyc-mcp`. It speaks Streamable HTTP, so it works in any MCP client that takes a remote server: ChatGPT, Claude, Cursor, VS Code, Windsurf, Cline, Codex, Gemini CLI and many more. Agents without MCP can follow the [agent skill](skills/crypto-swap-no-kyc-mcp/SKILL.md) and run the same swap through the plain HTTP API.
 
+![How it works: connect the MCP server, the agent finds the coins, reads the limits, quotes and checks the address, the swap opens with a one-time deposit address, and the coins go from your wallet through that address and come back as the new coin. The server holds no keys and moves no funds.](assets/how-it-works.png)
+
 ## What an agent can do
 
 | Tool | What it does |
