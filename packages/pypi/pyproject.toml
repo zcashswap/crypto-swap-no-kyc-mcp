@@ -1,0 +1,31 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "crypto-swap-no-kyc-mcp"
+version = "1.0.0"
+description = "No KYC crypto swap for AI agents: any pair among 600+ coins and tokens on 69 networks. Stdio bridge to the hosted MCP server at zcashswap.app/mcp."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.9"
+authors = [{ name = "zcash swap" }]
+keywords = ["mcp", "mcp-server", "model-context-protocol", "crypto", "swap", "no-kyc", "bridge", "exchange", "bitcoin", "ethereum", "usdt", "monero", "zcash", "ai-agent"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+    "Topic :: Office/Business :: Financial",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://zcashswap.app"
+Source = "https://github.com/zcashswap/crypto-swap-no-kyc-mcp"
+Issues = "https://github.com/zcashswap/crypto-swap-no-kyc-mcp/issues"
+
+[project.scripts]
+crypto-swap-no-kyc-mcp = "crypto_swap_no_kyc_mcp:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/crypto_swap_no_kyc_mcp"]

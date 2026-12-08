@@ -1,0 +1,44 @@
+{
+  "name": "crypto-swap-no-kyc-mcp",
+  "version": "1.0.0",
+  "description": "No KYC crypto swap for AI agents: any pair among 600+ coins and tokens on 69 networks. Stdio bridge to the hosted MCP server at zcashswap.app/mcp.",
+  "mcpName": "app.zcashswap/crypto-swap-no-kyc-mcp",
+  "bin": {
+    "crypto-swap-no-kyc-mcp": "bin/crypto-swap-no-kyc-mcp.js"
+  },
+  "files": [
+    "bin",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "crypto",
+    "swap",
+    "no-kyc",
+    "bridge",
+    "exchange",
+    "bitcoin",
+    "ethereum",
+    "usdt",
+    "monero",
+    "zcash",
+    "ai-agent"
+  ],
+  "homepage": "https://zcashswap.app",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zcashswap/crypto-swap-no-kyc-mcp.git",
+    "directory": "packages/npm"
+  },
+  "bugs": {
+    "url": "https://github.com/zcashswap/crypto-swap-no-kyc-mcp/issues"
+  },
+  "author": "zcash swap (https://zcashswap.app)",
+  "license": "MIT"
+}
