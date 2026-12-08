@@ -1,6 +1,6 @@
 # Crypto Swap No KYC: MCP Server and Agent Skill
 
-[![Crypto Swap No KYC MCP connector on Glama](https://glama.ai/mcp/connectors/app.zcashswap/crypto-swap-no-kyc-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/app.zcashswap/crypto-swap-no-kyc-mcp)
+[![Crypto Swap No KYC MCP connector on Glama](https://glama.ai/mcp/connectors/app.zcashswap/crypto-swap-no-kyc-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/app.zcashswap/crypto-swap-no-kyc-mcp) [![skills.sh](https://skills.sh/b/zcashswap/crypto-swap-no-kyc-mcp)](https://skills.sh/zcashswap/crypto-swap-no-kyc-mcp)
 
 Let any AI agent swap crypto with no KYC and no account. More than 600 coins and tokens on 69 networks can be swapped in any pair through [zcash swap](https://zcashswap.app): BTC to ETH, USDT on Tron to SOL, ETH to XMR, USDC on Base to USDT on Ethereum, or any of them to and from Zcash (ZEC). Nothing needs to be installed and no API key is needed. The MCP server runs at
 
