@@ -1,56 +1,112 @@
-# zcash swap for AI agents
+# Crypto Swap No KYC: MCP Server and Agent Skill
 
-Let an AI agent swap crypto to Zcash (ZEC), or ZEC to other coins, on [zcash swap](https://zcashswap.app). There is no KYC, no account and nothing to install: the MCP server runs at
+Let any AI agent swap crypto with no KYC and no account. More than 600 coins and tokens on 69 networks can be swapped in any pair through [zcash swap](https://zcashswap.app): BTC to ETH, USDT on Tron to SOL, ETH to XMR, USDC on Base to USDT on Ethereum, or any of them to and from Zcash (ZEC). Nothing needs to be installed and no API key is needed. The MCP server runs at
 
 ```
 https://zcashswap.app/mcp
 ```
 
-This repository holds the agent skill, a Claude Code plugin that bundles the skill with the server, and the listing file for MCP registries.
+It speaks Streamable HTTP, so it works in any MCP client that takes a remote server: ChatGPT, Claude, Cursor, VS Code, Windsurf, Codex, Gemini CLI and many more. Agents without MCP can follow the [agent skill](skills/crypto-swap-no-kyc-mcp/SKILL.md) and run the same swap through the plain HTTP API.
 
 ## What an agent can do
 
 | Tool | What it does |
 |---|---|
-| `find_coins` | Looks up a coin or token by name, symbol or network and returns its code. USDT on Tron is `USDT-TRX`, USDT on Ethereum is `USDT-ETH`, Zcash is `ZEC`. |
+| `find_coins` | Looks up a coin or token by name, symbol or network and returns its code. USDT on Tron is `USDT-TRX`, USDT on Ethereum is `USDT-ETH`, Bitcoin is `BTC`. |
 | `get_limits` | Smallest and largest amount one swap accepts for a pair. |
 | `get_quote` | What an amount brings at the current rate. |
 | `check_address` | Checks that an address fits the network of a coin. |
 | `create_swap` | Creates the swap and returns a one-time deposit address, the amount to send and a status link. |
 | `get_swap_status` | Follows the swap through deposit, confirming, sending and done. |
 
-BTC, ETH, SOL, USDT and USDC on their main networks, XMR, LTC, DOGE, XRP, TRX, ADA and several hundred other coins can be swapped to ZEC and back.
+## Coins and networks
 
-## Connect
+Any two coins in the catalog can be swapped. A token that lives on several chains has one code per chain, so the agent always picks the network along with the coin.
 
-**Claude Code**, the server alone:
+- **Native coins**: Bitcoin, Ethereum, Solana, XRP, Tron, TON, Cardano, Monero, Zcash, Litecoin, Dogecoin, Bitcoin Cash, Dash, Stellar, NEAR, Sui, Aptos, Kaspa, Hedera, Cosmos, Algorand, Tezos, Filecoin, Injective, Celestia, Bittensor and more.
+- **USDT** on Ethereum, Tron, BNB Chain, Solana, TON, Arbitrum, Optimism, Polygon, Avalanche, Aptos and Polkadot Asset Hub.
+- **USDC** on Ethereum, Base, Solana, BNB Chain, Arbitrum, Optimism, Polygon, Avalanche, Sui, Aptos and more.
+- **Tokens**: over 300 on Ethereum, 170 on BNB Chain, nearly 100 on Solana and 36 on Base, plus tokens on Arbitrum, Optimism, Polygon and other chains.
+
+The same swap works as a bridge. Sending USDT on Ethereum and receiving USDT on Tron, or ETH on Ethereum for ETH on Base, is a swap between two codes like any other.
+
+## Connect your agent
+
+The address is the same everywhere: `https://zcashswap.app/mcp`. No key or sign-in is needed.
+
+**ChatGPT**: turn on developer mode under Settings, Apps and Connectors, then create a connector with the server address.
+
+**Claude** (desktop and web): Settings, Connectors, add a custom connector with the server address.
+
+**Claude Code**:
 
 ```
-claude mcp add --transport http zcash-swap https://zcashswap.app/mcp
+claude mcp add --transport http crypto-swap-no-kyc-mcp https://zcashswap.app/mcp
 ```
 
-**Claude Code**, the server and the skill together, as a plugin:
-
-```
-/plugin marketplace add ilovecrypt0/zcash-swap
-/plugin install zcash-swap@zcash-swap
-```
-
-**Claude Desktop and claude.ai**: Settings, Connectors, add a custom connector with the address `https://zcashswap.app/mcp`.
-
-**Cursor, Windsurf, VS Code and other MCP clients** that take a remote server:
+**Cursor** (`~/.cursor/mcp.json`):
 
 ```json
 {
   "mcpServers": {
-    "zcash-swap": {
-      "url": "https://zcashswap.app/mcp"
-    }
+    "crypto-swap-no-kyc-mcp": { "url": "https://zcashswap.app/mcp" }
   }
 }
 ```
 
-**The skill alone**, for agents that read Agent Skills: copy `skills/zcash-swap` into your skills folder (for Claude Code, `~/.claude/skills/`), or run `npx skills add ilovecrypt0/zcash-swap`. The skill also explains the plain HTTP API, so an agent without MCP can run the same swap with HTTPS calls. The latest version is always at [zcashswap.app/skill.md](https://zcashswap.app/skill.md).
+**VS Code** (`.vscode/mcp.json`):
+
+```json
+{
+  "servers": {
+    "crypto-swap-no-kyc-mcp": { "type": "http", "url": "https://zcashswap.app/mcp" }
+  }
+}
+```
+
+**Windsurf** (`mcp_config.json`):
+
+```json
+{
+  "mcpServers": {
+    "crypto-swap-no-kyc-mcp": { "serverUrl": "https://zcashswap.app/mcp" }
+  }
+}
+```
+
+**Codex** (`~/.codex/config.toml`):
+
+```toml
+[mcp_servers.crypto-swap-no-kyc-mcp]
+url = "https://zcashswap.app/mcp"
+```
+
+**Gemini CLI** (`settings.json`):
+
+```json
+{
+  "mcpServers": {
+    "crypto-swap-no-kyc-mcp": { "httpUrl": "https://zcashswap.app/mcp" }
+  }
+}
+```
+
+**Any other client**: add a remote MCP server with the Streamable HTTP transport and the address above.
+
+## The agent skill
+
+[`skills/crypto-swap-no-kyc-mcp/SKILL.md`](skills/crypto-swap-no-kyc-mcp/SKILL.md) is in the open Agent Skills format. It teaches an agent the whole swap, the rules for handling someone else's funds, and the HTTP API for agents that do not use MCP.
+
+- Install it for the agents on your machine: `npx skills add crypto-swap-no-kyc/crypto-swap-no-kyc-mcp`
+- Or copy the `skills/crypto-swap-no-kyc-mcp` folder into your agent's skills folder.
+- The latest version is always at [zcashswap.app/skill.md](https://zcashswap.app/skill.md).
+
+Claude Code users can install the server and the skill together as a plugin:
+
+```
+/plugin marketplace add crypto-swap-no-kyc/crypto-swap-no-kyc-mcp
+/plugin install crypto-swap-no-kyc-mcp@crypto-swap-no-kyc
+```
 
 ## How a swap runs
 
@@ -60,7 +116,7 @@ claude mcp add --transport http zcash-swap https://zcashswap.app/mcp
 4. The coins are sent to that address in one transfer, by the person or by the agent's wallet once the person says yes.
 5. The other coin is paid to the person's own address, usually within minutes, and the status link shows every stage.
 
-The server never holds keys and never moves funds. Creating a swap only opens a deposit address. The rate floats, so the payout follows the rate at the moment the deposit is confirmed. ZEC is paid on the Zcash chain itself to a transparent address that starts with `t1`.
+The server never holds keys and never moves funds. Creating a swap only opens a deposit address. The rate floats, so the payout follows the rate at the moment the deposit is confirmed. Most swaps finish within minutes; Bitcoin needs about one block and Monero 20 to 40 minutes. ZEC is paid on the Zcash chain itself to a transparent address that starts with `t1`.
 
 ## Limits
 
@@ -69,7 +125,7 @@ Per IP address: 8 new swaps every 10 minutes and 120 MCP requests a minute.
 ## Links
 
 - Website: [zcashswap.app](https://zcashswap.app)
-- Skill: [zcashswap.app/skill.md](https://zcashswap.app/skill.md)
+- Agent skill: [zcashswap.app/skill.md](https://zcashswap.app/skill.md)
 - Site guide for AI assistants: [zcashswap.app/llms.txt](https://zcashswap.app/llms.txt)
 
 ## License

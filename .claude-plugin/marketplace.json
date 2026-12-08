@@ -1,17 +1,17 @@
 {
-  "name": "zcash-swap",
+  "name": "crypto-swap-no-kyc",
   "owner": {
     "name": "zcash swap",
     "url": "https://zcashswap.app"
   },
   "metadata": {
-    "description": "Swap crypto to Zcash (ZEC) and back from an AI agent."
+    "description": "Crypto Swap No KYC: MCP server and agent skill for swapping any pair among 600+ coins and tokens."
   },
   "plugins": [
     {
-      "name": "zcash-swap",
+      "name": "crypto-swap-no-kyc-mcp",
       "source": "./",
-      "description": "Swap crypto to Zcash (ZEC) and back from your agent, with no KYC and no account. Bundles the zcash-swap skill and MCP server.",
+      "description": "Swap crypto with no KYC and no account from your agent, any pair among 600+ coins and tokens on 69 networks. Bundles the crypto-swap-no-kyc-mcp skill and MCP server.",
       "version": "1.0.0",
       "category": "finance",
       "homepage": "https://zcashswap.app"

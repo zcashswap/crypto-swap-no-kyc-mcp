@@ -1,20 +1,20 @@
 ---
-name: zcash-swap
-description: Swap crypto to Zcash (ZEC), or ZEC to other coins, through zcash swap (https://zcashswap.app) with no KYC and no account. Use it when someone wants to get, buy, bridge or convert into ZEC from BTC, ETH, SOL, USDT, USDC, XMR or hundreds of other coins and tokens, or to turn ZEC into one of them. Covers finding the right coin and network, minimums, quotes, creating the swap, handing over the deposit details and following the swap until the payout lands.
+name: crypto-swap-no-kyc-mcp
+description: Swap crypto with no KYC and no account, between any of 647 coins and tokens on 69 networks, through zcash swap (https://zcashswap.app). Use it when someone wants to swap, exchange, convert or bridge crypto across coins or chains, such as BTC to ETH, USDT on Tron to SOL, ETH to XMR, USDC on Base to USDT on Ethereum, or any coin to and from Zcash (ZEC). Covers finding the right coin and network, minimums, quotes, creating the swap, handing over the deposit details and following the swap until the payout lands.
 ---
 
-# zcash swap
+# Crypto Swap No KYC: MCP Server and Agent Skill
 
-zcash swap (https://zcashswap.app) moves crypto into Zcash (ZEC) and back out of it. There is no sign-up, no email and no KYC. Each swap gets a one-time deposit address, and once the coins arrive there, the other coin is paid to the person's own address, usually within minutes.
+zcash swap (https://zcashswap.app) swaps 647 coins and tokens across 69 networks, with no sign-up, no email and no KYC. Any pair works: BTC to ETH, USDT on Tron to SOL, ETH to XMR, the same token from one chain to another, and every coin to and from Zcash (ZEC), where the site began. Each swap gets a one-time deposit address, and once the coins arrive there, the other coin is paid to the person's own address, usually within minutes.
 
 You can run a swap from start to end yourself, through the MCP server or with plain HTTPS calls.
 
 ## Connect
 
 - **MCP server**, Streamable HTTP, nothing to install: `https://zcashswap.app/mcp`
+  Any MCP client that takes a remote server can use it: ChatGPT, Claude, Cursor, VS Code, Windsurf, Codex, Gemini CLI and others. Setup steps for each are at https://github.com/crypto-swap-no-kyc/crypto-swap-no-kyc-mcp
   Tools: `find_coins`, `get_limits`, `get_quote`, `check_address`, `create_swap`, `get_swap_status`.
-  In Claude Code: `claude mcp add --transport http zcash-swap https://zcashswap.app/mcp`
-- **HTTP API**, JSON over HTTPS, described at the end of this file. Use it when no MCP client is at hand.
+- **HTTP API**, JSON over HTTPS, described at the end of this file. Any agent that can make web requests can run a swap with it, MCP or not.
 
 ## Rules
 
@@ -39,11 +39,10 @@ If you cannot send funds yourself, hand over a link with the swap filled in, and
 
 ## Good to know
 
-- ZEC is paid on the Zcash chain itself, to a `t1` address. The person can shield it in their own wallet afterwards.
-- ZEC can be sent from any Zcash wallet, such as Zashi, Ywallet or Zingo, or withdrawn from an exchange.
-- Typical times: 2 to 15 minutes for most routes, under 10 minutes for Bitcoin, 20 to 40 minutes for Monero.
-- Any pair in the catalog can be swapped, though the site is built around ZEC.
-- Guides for each coin, in both directions: https://zcashswap.app/llms.txt
+- Any two coins in the catalog can be swapped, including one token moving between chains, such as USDT on Ethereum to USDT on Tron. Pick the code for the exact network on each side.
+- Most swaps finish within minutes. The deposit has to confirm on its own chain first, so slow chains take longer: Bitcoin needs about one block, Monero 20 to 40 minutes.
+- ZEC payouts go to a transparent Zcash address that starts with `t1`, on the Zcash chain itself; the person can shield the ZEC in their own wallet afterwards. ZEC can be sent from any Zcash wallet, such as Zashi, Ywallet or Zingo, or from an exchange.
+- Guides for the most used coins, in both directions: https://zcashswap.app/llms.txt
 
 ## HTTP API
 

@@ -1,13 +1,28 @@
 {
-  "name": "zcash-swap",
+  "name": "crypto-swap-no-kyc-mcp",
   "version": "1.0.0",
-  "description": "Swap crypto to Zcash (ZEC) and back from your agent, with no KYC and no account: coin lookup, minimums, quotes, swap creation and tracking through the zcash swap MCP server.",
+  "description": "Swap crypto with no KYC and no account from your agent: any pair among 600+ coins and tokens on 69 networks, such as BTC, ETH, SOL, USDT, USDC, XMR and ZEC. Coin lookup, minimums, quotes, swap creation and tracking through the zcash swap MCP server.",
   "author": {
     "name": "zcash swap",
     "url": "https://zcashswap.app"
   },
   "homepage": "https://zcashswap.app",
-  "repository": "https://github.com/ilovecrypt0/zcash-swap",
+  "repository": "https://github.com/crypto-swap-no-kyc/crypto-swap-no-kyc-mcp",
   "license": "MIT",
-  "keywords": ["zcash", "zec", "swap", "bridge", "crypto", "exchange", "mcp", "no-kyc"]
+  "keywords": [
+    "crypto-swap",
+    "no-kyc",
+    "exchange",
+    "bridge",
+    "cross-chain",
+    "bitcoin",
+    "ethereum",
+    "solana",
+    "usdt",
+    "usdc",
+    "monero",
+    "zcash",
+    "mcp",
+    "agent-skill"
+  ]
 }
