@@ -7,7 +7,7 @@
     "url": "https://zcashswap.app"
   },
   "homepage": "https://zcashswap.app",
-  "repository": "https://github.com/crypto-swap-no-kyc/crypto-swap-no-kyc-mcp",
+  "repository": "https://github.com/zcashswap/crypto-swap-no-kyc-mcp",
   "license": "MIT",
   "keywords": [
     "crypto-swap",

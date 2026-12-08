@@ -97,14 +97,14 @@ url = "https://zcashswap.app/mcp"
 
 [`skills/crypto-swap-no-kyc-mcp/SKILL.md`](skills/crypto-swap-no-kyc-mcp/SKILL.md) is in the open Agent Skills format. It teaches an agent the whole swap, the rules for handling someone else's funds, and the HTTP API for agents that do not use MCP.
 
-- Install it for the agents on your machine: `npx skills add crypto-swap-no-kyc/crypto-swap-no-kyc-mcp`
+- Install it for the agents on your machine: `npx skills add zcashswap/crypto-swap-no-kyc-mcp`
 - Or copy the `skills/crypto-swap-no-kyc-mcp` folder into your agent's skills folder.
 - The latest version is always at [zcashswap.app/skill.md](https://zcashswap.app/skill.md).
 
 Claude Code users can install the server and the skill together as a plugin:
 
 ```
-/plugin marketplace add crypto-swap-no-kyc/crypto-swap-no-kyc-mcp
+/plugin marketplace add zcashswap/crypto-swap-no-kyc-mcp
 /plugin install crypto-swap-no-kyc-mcp@crypto-swap-no-kyc
 ```
 

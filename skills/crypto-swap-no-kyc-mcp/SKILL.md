@@ -12,7 +12,7 @@ You can run a swap from start to end yourself, through the MCP server or with pl
 ## Connect
 
 - **MCP server**, Streamable HTTP, nothing to install: `https://zcashswap.app/mcp`
-  Any MCP client that takes a remote server can use it: ChatGPT, Claude, Cursor, VS Code, Windsurf, Codex, Gemini CLI and others. Setup steps for each are at https://github.com/crypto-swap-no-kyc/crypto-swap-no-kyc-mcp
+  Any MCP client that takes a remote server can use it: ChatGPT, Claude, Cursor, VS Code, Windsurf, Codex, Gemini CLI and others. Setup steps for each are at https://github.com/zcashswap/crypto-swap-no-kyc-mcp
   Tools: `find_coins`, `get_limits`, `get_quote`, `check_address`, `create_swap`, `get_swap_status`.
 - **HTTP API**, JSON over HTTPS, described at the end of this file. Any agent that can make web requests can run a swap with it, MCP or not.
 
