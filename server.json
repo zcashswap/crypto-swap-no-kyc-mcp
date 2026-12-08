@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
+  "name": "io.github.ilovecrypt0/zcash-swap",
+  "title": "zcash swap",
+  "description": "Swap crypto to Zcash (ZEC) and back with no KYC: find coins, quote, create and track swaps.",
+  "version": "1.0.0",
+  "websiteUrl": "https://zcashswap.app",
+  "repository": {
+    "url": "https://github.com/ilovecrypt0/zcash-swap",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://zcashswap.app/mcp"
+    }
+  ]
+}

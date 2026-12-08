@@ -1,0 +1,20 @@
+{
+  "name": "zcash-swap",
+  "owner": {
+    "name": "zcash swap",
+    "url": "https://zcashswap.app"
+  },
+  "metadata": {
+    "description": "Swap crypto to Zcash (ZEC) and back from an AI agent."
+  },
+  "plugins": [
+    {
+      "name": "zcash-swap",
+      "source": "./",
+      "description": "Swap crypto to Zcash (ZEC) and back from your agent, with no KYC and no account. Bundles the zcash-swap skill and MCP server.",
+      "version": "1.0.0",
+      "category": "finance",
+      "homepage": "https://zcashswap.app"
+    }
+  ]
+}

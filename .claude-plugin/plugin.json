@@ -1,0 +1,13 @@
+{
+  "name": "zcash-swap",
+  "version": "1.0.0",
+  "description": "Swap crypto to Zcash (ZEC) and back from your agent, with no KYC and no account: coin lookup, minimums, quotes, swap creation and tracking through the zcash swap MCP server.",
+  "author": {
+    "name": "zcash swap",
+    "url": "https://zcashswap.app"
+  },
+  "homepage": "https://zcashswap.app",
+  "repository": "https://github.com/ilovecrypt0/zcash-swap",
+  "license": "MIT",
+  "keywords": ["zcash", "zec", "swap", "bridge", "crypto", "exchange", "mcp", "no-kyc"]
+}
