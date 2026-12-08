@@ -103,6 +103,18 @@ url = "https://zcashswap.app/mcp"
 }
 ```
 
+**Clients that only start local servers**: the same server ships as a small stdio bridge on [npm](https://www.npmjs.com/package/crypto-swap-no-kyc-mcp) and [PyPI](https://pypi.org/project/crypto-swap-no-kyc-mcp/). It has no dependencies and passes every message to the address above.
+
+```json
+{
+  "mcpServers": {
+    "crypto-swap-no-kyc-mcp": { "command": "npx", "args": ["-y", "crypto-swap-no-kyc-mcp"] }
+  }
+}
+```
+
+With Python, use `"command": "uvx"` and `"args": ["crypto-swap-no-kyc-mcp"]` instead.
+
 **Any other client**: add a remote MCP server with the Streamable HTTP transport and the address above.
 
 ## The agent skill
@@ -139,6 +151,8 @@ Per IP address: 8 new swaps every 10 minutes and 120 MCP requests a minute.
 - Website: [zcashswap.app](https://zcashswap.app)
 - Agent skill: [zcashswap.app/skill.md](https://zcashswap.app/skill.md)
 - Site guide for AI assistants: [zcashswap.app/llms.txt](https://zcashswap.app/llms.txt)
+- npm package: [crypto-swap-no-kyc-mcp](https://www.npmjs.com/package/crypto-swap-no-kyc-mcp)
+- PyPI package: [crypto-swap-no-kyc-mcp](https://pypi.org/project/crypto-swap-no-kyc-mcp/)
 - Glama listing: [glama.ai/mcp/connectors/app.zcashswap/crypto-swap-no-kyc-mcp](https://glama.ai/mcp/connectors/app.zcashswap/crypto-swap-no-kyc-mcp)
 - Organization: [github.com/zcashswap](https://github.com/zcashswap)
 - Support: [support@zcashswap.app](mailto:support@zcashswap.app)

@@ -3,7 +3,7 @@
   "name": "app.zcashswap/crypto-swap-no-kyc-mcp",
   "title": "Crypto Swap No KYC",
   "description": "No KYC crypto swap for agents: any pair among 600+ coins on 69 networks. Quote, swap and track.",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "websiteUrl": "https://zcashswap.app",
   "icons": [
     {
@@ -18,6 +18,28 @@
     "url": "https://github.com/zcashswap/crypto-swap-no-kyc-mcp",
     "source": "github"
   },
+  "packages": [
+    {
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "identifier": "crypto-swap-no-kyc-mcp",
+      "version": "1.0.0",
+      "runtimeHint": "npx",
+      "transport": {
+        "type": "stdio"
+      }
+    },
+    {
+      "registryType": "pypi",
+      "registryBaseUrl": "https://pypi.org",
+      "identifier": "crypto-swap-no-kyc-mcp",
+      "version": "1.0.0",
+      "runtimeHint": "uvx",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ],
   "remotes": [
     {
       "type": "streamable-http",
