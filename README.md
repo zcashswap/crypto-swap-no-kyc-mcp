@@ -131,7 +131,7 @@ Per IP address: 8 new swaps every 10 minutes and 120 MCP requests a minute.
 - Organization: [github.com/zcashswap](https://github.com/zcashswap)
 - Support: [support@zcashswap.app](mailto:support@zcashswap.app)
 
-[![skills.sh](https://skills.sh/b/zcashswap/crypto-swap-no-kyc-mcp)](https://skills.sh/zcashswap/crypto-swap-no-kyc-mcp)
+[![Crypto Swap No KYC MCP connector on Glama](https://glama.ai/mcp/connectors/app.zcashswap/crypto-swap-no-kyc-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/app.zcashswap/crypto-swap-no-kyc-mcp) [![skills.sh](https://skills.sh/b/zcashswap/crypto-swap-no-kyc-mcp)](https://skills.sh/zcashswap/crypto-swap-no-kyc-mcp)
 
 ## License
 
