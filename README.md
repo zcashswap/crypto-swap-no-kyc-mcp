@@ -127,6 +127,8 @@ Per IP address: 8 new swaps every 10 minutes and 120 MCP requests a minute.
 - Website: [zcashswap.app](https://zcashswap.app)
 - Agent skill: [zcashswap.app/skill.md](https://zcashswap.app/skill.md)
 - Site guide for AI assistants: [zcashswap.app/llms.txt](https://zcashswap.app/llms.txt)
+- Organization: [github.com/zcashswap](https://github.com/zcashswap)
+- Support: [support@zcashswap.app](mailto:support@zcashswap.app)
 
 ## License
 
