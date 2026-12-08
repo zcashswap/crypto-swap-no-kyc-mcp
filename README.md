@@ -95,7 +95,13 @@ More detail is in [llms-install.md](llms-install.md).
 url = "https://zcashswap.app/mcp"
 ```
 
-**Gemini CLI** (`settings.json`):
+**Gemini CLI**: install it as an extension, which brings the skill along:
+
+```
+gemini extensions install https://github.com/zcashswap/crypto-swap-no-kyc-mcp
+```
+
+Or add only the server to `settings.json`:
 
 ```json
 {
@@ -104,6 +110,8 @@ url = "https://zcashswap.app/mcp"
   }
 }
 ```
+
+**Grok** (paid plans): open [grok.com/connectors](https://grok.com/connectors), choose New Connector, then Custom, and paste the server address.
 
 **Hermes Agent**: this repository is also an [Agent Plugins](https://agent-plugins.org) 1.0 package (`plugin.json`, `mcp.json` and the skill), so Hermes installs the server and the skill together. The package marks the server as untrusted, so Hermes asks you before each tool call.
 
