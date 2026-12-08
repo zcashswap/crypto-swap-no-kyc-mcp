@@ -1,12 +1,14 @@
 # Crypto Swap No KYC: MCP Server and Agent Skill
 
+[![Crypto Swap No KYC MCP connector on Glama](https://glama.ai/mcp/connectors/app.zcashswap/crypto-swap-no-kyc-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/app.zcashswap/crypto-swap-no-kyc-mcp)
+
 Let any AI agent swap crypto with no KYC and no account. More than 600 coins and tokens on 69 networks can be swapped in any pair through [zcash swap](https://zcashswap.app): BTC to ETH, USDT on Tron to SOL, ETH to XMR, USDC on Base to USDT on Ethereum, or any of them to and from Zcash (ZEC). Nothing needs to be installed and no API key is needed. The MCP server runs at
 
 ```
 https://zcashswap.app/mcp
 ```
 
-It is listed in the [official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=app.zcashswap) as `app.zcashswap/crypto-swap-no-kyc-mcp`. It speaks Streamable HTTP, so it works in any MCP client that takes a remote server: ChatGPT, Claude, Cursor, VS Code, Windsurf, Codex, Gemini CLI and many more. Agents without MCP can follow the [agent skill](skills/crypto-swap-no-kyc-mcp/SKILL.md) and run the same swap through the plain HTTP API.
+It is listed in the [official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=app.zcashswap) as `app.zcashswap/crypto-swap-no-kyc-mcp` and on [Glama](https://glama.ai/mcp/connectors/app.zcashswap/crypto-swap-no-kyc-mcp). It speaks Streamable HTTP, so it works in any MCP client that takes a remote server: ChatGPT, Claude, Cursor, VS Code, Windsurf, Codex, Gemini CLI and many more. Agents without MCP can follow the [agent skill](skills/crypto-swap-no-kyc-mcp/SKILL.md) and run the same swap through the plain HTTP API.
 
 ## What an agent can do
 
