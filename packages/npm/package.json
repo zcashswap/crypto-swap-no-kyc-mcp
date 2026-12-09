@@ -1,7 +1,7 @@
 {
   "name": "crypto-swap-no-kyc-mcp",
-  "version": "1.0.0",
-  "description": "No KYC crypto swap for AI agents: any pair among 600+ coins and tokens on 69 networks. Stdio bridge to the hosted MCP server at zcashswap.app/mcp.",
+  "version": "1.0.1",
+  "description": "No KYC crypto swap for AI agents: any pair among 600+ coins and tokens on 69 networks. Stdio bridge to the hosted MCP server of https://zcashswap.app",
   "mcpName": "app.zcashswap/crypto-swap-no-kyc-mcp",
   "bin": {
     "crypto-swap-no-kyc-mcp": "bin/crypto-swap-no-kyc-mcp.js"

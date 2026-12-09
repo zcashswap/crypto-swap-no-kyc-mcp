@@ -1,6 +1,6 @@
 # crypto-swap-no-kyc-mcp
 
-Swap crypto with no KYC from any AI agent. This package runs the [Crypto Swap No KYC](https://github.com/zcashswap/crypto-swap-no-kyc-mcp) MCP server over stdio, for MCP clients that start local servers by command. More than 600 coins and tokens on 69 networks can be swapped in any pair, such as BTC to ETH, USDT on Tron to SOL or ETH to XMR, and a token can be bridged from one chain to another.
+Swap crypto with No KYC from any AI agent, through [zcashswap.app](https://zcashswap.app). This package runs the [Crypto Swap No KYC](https://github.com/zcashswap/crypto-swap-no-kyc-mcp) MCP server over stdio, for MCP clients that start local servers by command. More than 600 coins and tokens on 69 networks can be swapped in any pair, such as BTC to ETH, USDT on Tron to SOL or ETH to XMR, and a token can be bridged from one chain to another.
 
 The package has no dependencies. It passes every message to the hosted server at `https://zcashswap.app/mcp`, so the tools and the coin list are always current. Clients that accept a server URL can connect to that address directly and skip this package.
 
