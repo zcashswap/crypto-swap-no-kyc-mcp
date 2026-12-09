@@ -1,0 +1,18 @@
+{
+  "name": "crypto-swap-no-kyc-mcp",
+  "displayName": "Crypto Swap No KYC",
+  "version": "1.0.0",
+  "description": "Swap crypto with no KYC and no account from Cursor: any pair among 600+ coins and tokens on 60+ networks, such as BTC, ETH, SOL, USDT, USDC, XMR and ZEC. The agent finds the coins, reads the limits, gets a quote, checks the receiving address and opens the swap, which returns a one-time deposit address and a status link. Bundles the zcash swap MCP server and agent skill.",
+  "author": {
+    "name": "zcash swap",
+    "email": "support@zcashswap.app",
+    "url": "https://zcashswap.app"
+  },
+  "homepage": "https://zcashswap.app",
+  "repository": "https://github.com/zcashswap/crypto-swap-no-kyc-mcp",
+  "license": "MIT",
+  "keywords": ["crypto-swap", "no-kyc", "exchange", "bridge", "cross-chain", "bitcoin", "ethereum", "solana", "usdt", "usdc", "monero", "zcash", "mcp", "agent-skill"],
+  "logo": "assets/logo-400.png",
+  "skills": "skills",
+  "mcpServers": ".mcp.json"
+}
