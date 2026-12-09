@@ -12,5 +12,8 @@
   "repository": "https://github.com/zcashswap/crypto-swap-no-kyc-mcp",
   "license": "MIT",
   "privacyPolicyUrl": "https://zcashswap.app/privacy",
+  "termsOfServiceUrl": "https://zcashswap.app/terms",
+  "supportUrl": "https://github.com/zcashswap/crypto-swap-no-kyc-mcp/issues",
+  "documentationUrl": "https://github.com/zcashswap/crypto-swap-no-kyc-mcp#readme",
   "keywords": ["crypto-swap", "no-kyc", "exchange", "bridge", "cross-chain", "bitcoin", "ethereum", "solana", "usdt", "usdc", "monero", "zcash"]
 }
