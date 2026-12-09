@@ -18,7 +18,7 @@ Claude never asks for a seed phrase or a private key, and opening a swap moves n
 
 ## What the plugin sends, and where
 
-The plugin connects to one server only, `https://zcashswap.app/mcp`. It runs no local code, reads no files and needs no credentials.
+The plugin talks to one service only, zcash swap. Claude uses the MCP connector at `https://zcashswap.app/mcp`; when that connector isn't available, the skill can run the same steps through the service's HTTP API at `https://zcashswap.app/api/`, which takes the same data. The plugin runs no local code, reads no files and needs no credentials.
 
 - Looking up coins, limits and quotes sends coin codes and amounts.
 - Checking an address sends that address and its coin code.
