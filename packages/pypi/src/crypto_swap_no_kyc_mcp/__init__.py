@@ -11,7 +11,7 @@ import threading
 import urllib.error
 import urllib.request
 
-__version__ = "1.0.0"
+__version__ = "1.0.1"
 
 ENDPOINT = os.environ.get("CRYPTO_SWAP_NO_KYC_MCP_URL", "https://zcashswap.app/mcp")
 TIMEOUT = 120
