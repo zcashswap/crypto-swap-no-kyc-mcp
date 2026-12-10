@@ -1,7 +1,7 @@
 {
-  "name": "crypto-swap-quotes",
+  "name": "crypto-swap-no-kyc-mcp",
   "displayName": "Crypto Swap Quotes",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Live crypto conversion rates in Claude: what an amount of one coin converts to in another, and the smallest amount a pair accepts, for 600+ coins and tokens on 60+ networks. Read-only: it places no orders, builds no transactions and takes no wallet address.",
   "author": {
     "name": "zcash swap",

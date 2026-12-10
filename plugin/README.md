@@ -35,7 +35,7 @@ zcash swap sees the IP address and User-Agent of the connection, like any web se
 
 ## Who runs it
 
-zcash swap runs a crypto swap service at [zcashswap.app](https://zcashswap.app), and these are its rates. This repository also holds the service's full MCP server setup, which is a separate package. This plugin does not include it or connect to it.
+zcash swap runs a crypto swap service at [zcashswap.app](https://zcashswap.app), and these are its rates. The plugin's id, `crypto-swap-no-kyc-mcp`, is the name of its repository. The repository also holds the setup for the service's full MCP server, which is a separate package. This plugin does not include it or connect to it.
 
 ## Help
 
