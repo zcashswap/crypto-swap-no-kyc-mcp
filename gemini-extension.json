@@ -1,7 +1,7 @@
 {
   "name": "crypto-swap-no-kyc-mcp",
   "version": "1.1.0",
-  "description": "Swap crypto with no KYC and no account: any pair among 600+ coins and tokens on 69 networks, such as BTC, ETH, SOL, USDT, USDC, XMR and ZEC. Coin lookup, minimums, quotes, address checks, swap creation and tracking through the zcash swap MCP server, with the agent skill bundled.",
+  "description": "Swap crypto with no KYC and no account: any pair among 600+ coins and tokens on 69 networks, such as BTC, ETH, SOL, USDT, USDC, XMR and ZEC. Coin lookup, minimums, quotes, address checks, swap creation and tracking through the Zcash Swap MCP server, with the agent skill bundled.",
   "mcpServers": {
     "crypto-swap-no-kyc-mcp": {
       "httpUrl": "https://zcashswap.app/mcp"

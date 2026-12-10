@@ -10,7 +10,7 @@ readme = "README.md"
 license = "MIT"
 license-files = ["LICENSE"]
 requires-python = ">=3.9"
-authors = [{ name = "zcash swap" }]
+authors = [{ name = "Zcash Swap" }]
 keywords = ["mcp", "mcp-server", "model-context-protocol", "crypto", "swap", "no-kyc", "bridge", "exchange", "bitcoin", "ethereum", "usdt", "monero", "zcash", "ai-agent"]
 classifiers = [
     "Programming Language :: Python :: 3",

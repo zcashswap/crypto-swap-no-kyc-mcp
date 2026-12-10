@@ -1,6 +1,6 @@
 # Crypto Swap Quotes
 
-Ask Claude what an amount of one coin converts to in another and get a live rate. The plugin reads conversion rates and minimum amounts for 600+ coins and tokens on 60+ networks from [zcash swap](https://zcashswap.app).
+Ask Claude what an amount of one coin converts to in another and get a live rate. The plugin reads conversion rates and minimum amounts for 600+ coins and tokens on 60+ networks from [Zcash Swap](https://zcashswap.app).
 
 It only reads. It has no tool that places an order, builds or signs a transaction, or moves funds, and it never takes a wallet address.
 
@@ -29,13 +29,13 @@ Rates float, so each answer is an estimate at the time it was read. They are the
 The plugin talks to one address, `https://zcashswap.app/mcp/quotes`. It runs no local code, reads no files and needs no credentials.
 
 - `find_coins` sends the search words.
-- `get_quote` and `get_limits` send the two coin codes, and for a quote the amount. zcash swap passes these to its exchange partner to read the rate, without the IP address.
+- `get_quote` and `get_limits` send the two coin codes, and for a quote the amount. Zcash Swap passes these to its exchange partner to read the rate, without the IP address.
 
-zcash swap sees the IP address and User-Agent of the connection, like any web service. To limit how many requests one connection can send, it keeps a counter under a one-way hash of the IP address and deletes it within two days. Technical logs record errors, can include the details of a failed request, and are deleted within about three months. The full privacy policy is at https://zcashswap.app/privacy.
+Zcash Swap sees the IP address and User-Agent of the connection, like any web service. To limit how many requests one connection can send, it keeps a counter under a one-way hash of the IP address and deletes it within two days. Technical logs record errors, can include the details of a failed request, and are deleted within about three months. The full privacy policy is at https://zcashswap.app/privacy.
 
 ## Who runs it
 
-zcash swap runs a crypto swap service at [zcashswap.app](https://zcashswap.app), and these are its rates. The plugin's id, `crypto-swap-no-kyc-mcp`, is the name of its repository. The repository also holds the setup for the service's full MCP server, which is a separate package. This plugin does not include it or connect to it.
+Zcash Swap runs a crypto swap service at [zcashswap.app](https://zcashswap.app), and these are its rates. The plugin's id, `crypto-swap-no-kyc-mcp`, is the name of its repository. The repository also holds the setup for the service's full MCP server, which is a separate package. This plugin does not include it or connect to it.
 
 ## Help
 
