@@ -1,8 +1,8 @@
 {
-  "name": "crypto-swap-no-kyc-mcp",
-  "displayName": "Crypto Swap No KYC",
-  "version": "1.0.0",
-  "description": "Swap crypto with No KYC and no account from Claude: any pair among 600+ coins and tokens on 60+ networks, such as BTC, ETH, SOL, USDT, USDC, XMR and ZEC. Coin lookup, minimums, quotes, address checks, swap creation and tracking through the zcash swap MCP server, with the agent skill bundled.",
+  "name": "crypto-swap-quotes",
+  "displayName": "Crypto Swap Quotes",
+  "version": "1.1.0",
+  "description": "Live crypto conversion rates in Claude: what an amount of one coin converts to in another, and the smallest amount a pair accepts, for 600+ coins and tokens on 60+ networks. Read-only: it places no orders, builds no transactions and takes no wallet address.",
   "author": {
     "name": "zcash swap",
     "email": "support@zcashswap.app",
@@ -14,6 +14,6 @@
   "privacyPolicyUrl": "https://zcashswap.app/privacy",
   "termsOfServiceUrl": "https://zcashswap.app/terms",
   "supportUrl": "https://github.com/zcashswap/crypto-swap-no-kyc-mcp/issues",
-  "documentationUrl": "https://github.com/zcashswap/crypto-swap-no-kyc-mcp#readme",
-  "keywords": ["crypto-swap", "no-kyc", "exchange", "bridge", "cross-chain", "bitcoin", "ethereum", "solana", "usdt", "usdc", "monero", "zcash"]
+  "documentationUrl": "https://github.com/zcashswap/crypto-swap-no-kyc-mcp/blob/main/plugin/README.md",
+  "keywords": ["crypto-rates", "crypto-prices", "quotes", "conversion", "exchange-rate", "read-only", "bitcoin", "ethereum", "solana", "usdt", "monero", "zcash"]
 }

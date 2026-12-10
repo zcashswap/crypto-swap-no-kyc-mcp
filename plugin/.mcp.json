@@ -1,8 +1,8 @@
 {
   "mcpServers": {
-    "crypto-swap-no-kyc-mcp": {
+    "crypto-swap-quotes": {
       "type": "http",
-      "url": "https://zcashswap.app/mcp"
+      "url": "https://zcashswap.app/mcp/quotes"
     }
   }
 }

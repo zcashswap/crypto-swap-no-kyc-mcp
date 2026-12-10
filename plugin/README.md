@@ -1,31 +1,49 @@
-# Crypto Swap No KYC
+# Crypto Swap Quotes
 
-This plugin lets Claude swap crypto for you through [zcash swap](https://zcashswap.app), with No KYC and no account. Any pair among 600+ coins and tokens on 60+ networks works, including one token moving between chains, such as USDT from Tron to Ethereum or USDC from Base to Arbitrum.
+Ask Claude what an amount of one coin converts to in another and get a live rate. The plugin reads conversion rates and minimum amounts for 600+ coins and tokens on 60+ networks from [zcash swap](https://zcashswap.app).
+
+It only reads. It has no tool that places an order, builds or signs a transaction, or moves funds, and it never takes a wallet address.
 
 ## What's in it
 
-- **Skill** `crypto-swap-no-kyc-mcp`: the steps and safety rules for a swap. Claude finds the right coin and network, reads the minimum, gets a quote, checks your payout address, reads the whole swap back to you and waits for your yes before opening it.
-- **MCP connector** to the hosted zcash swap server at `https://zcashswap.app/mcp` (Streamable HTTP, no API key). It has six tools: `find_coins`, `get_limits`, `get_quote`, `check_address`, `create_swap` and `get_swap_status`.
+- **Skill** `crypto-swap-quotes`: how Claude picks the right coin and network, reads the rate and reports it as an estimate.
+- **MCP connector** to `https://zcashswap.app/mcp/quotes` (Streamable HTTP, no account and no API key), with three read-only tools:
 
-## How a swap goes
+| Tool | What it does |
+|---|---|
+| `find_coins` | Looks up a coin or token by name, symbol or network and returns its code |
+| `get_quote` | Returns what an amount converts to at the current rate |
+| `get_limits` | Returns the smallest and largest amount for a pair |
 
-1. You ask for a swap, for example "swap 150 USDT on Tron to ZEC".
-2. Claude shows the quote, the minimum and the checked payout address, and asks you to confirm.
-3. It opens the swap, which returns a one-time deposit address, the exact amount to send and a status link.
-4. You send the deposit from your own wallet, and Claude follows the swap until the payout reaches your address. Most swaps finish in 1 to 20 minutes.
+## Try it
 
-Claude never asks for a seed phrase or a private key, and opening a swap moves no funds.
+- "How much ETH is 0.05 BTC right now?"
+- "What is 1 ZEC worth in USDC?"
+- "Compare the rate for 500 USDT to SOL from Tron, Ethereum and BNB Chain."
+- "What is the smallest amount for USDT on Tron to XMR?"
+
+Rates float, so each answer is an estimate at the time it was read. They are the rates of one service and can differ from a market index. Nothing here is financial advice.
 
 ## What the plugin sends, and where
 
-The plugin talks to one service only, zcash swap. Claude uses the MCP connector at `https://zcashswap.app/mcp`; when that connector isn't available, the skill can run the same steps through the service's HTTP API at `https://zcashswap.app/api/`, which takes the same data. The plugin runs no local code, reads no files and needs no credentials.
+The plugin talks to one address, `https://zcashswap.app/mcp/quotes`. It runs no local code, reads no files and needs no credentials.
 
-- Looking up coins, limits and quotes sends coin codes and amounts.
-- Checking an address sends that address and its coin code.
-- Opening a swap sends the pair, the amount, your payout address, and the memo or refund address when you give one. The payout address, memo and refund address go to the exchange partner that carries out the swap; zcash swap does not write them to its own record.
-- Reading the status sends the swap id.
+- `find_coins` sends the search words.
+- `get_quote` and `get_limits` send the two coin codes, and for a quote the amount. zcash swap passes these to its exchange partner to read the rate, without the IP address.
 
-For each swap, zcash swap keeps a record of the coins, the amounts, the time, the status, the app name the agent reported and the details of the connection, such as the IP address. Records are deleted twelve months after the swap. The full privacy policy is at https://zcashswap.app/privacy.
+zcash swap sees the IP address and User-Agent of the connection, like any web service. To limit how many requests one connection can send, it keeps a counter under a one-way hash of the IP address and deletes it within two days. Technical logs record errors, can include the details of a failed request, and are deleted within about three months. The full privacy policy is at https://zcashswap.app/privacy.
+
+## Who runs it
+
+zcash swap runs a crypto swap service at [zcashswap.app](https://zcashswap.app), and these are its rates. This repository also holds the service's full MCP server setup, which is a separate package. This plugin does not include it or connect to it.
+
+## Help
+
+- **A coin is not found:** try its symbol with the network, such as "usdt tron".
+- **The amount is below the minimum:** ask for the minimum of the pair, then quote a larger amount.
+- **No answer from the service:** try again in a minute.
+
+Questions and problems: [open an issue](https://github.com/zcashswap/crypto-swap-no-kyc-mcp/issues) or write to support@zcashswap.app.
 
 ## License
 
