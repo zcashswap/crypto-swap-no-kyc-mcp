@@ -181,6 +181,10 @@ Per IP address: 8 new swaps every 10 minutes and 120 MCP requests a minute.
 
 [![Crypto Swap No KYC MCP connector on Glama](https://glama.ai/mcp/connectors/app.zcashswap/crypto-swap-no-kyc-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/app.zcashswap/crypto-swap-no-kyc-mcp) [![skills.sh](https://skills.sh/b/zcashswap/crypto-swap-no-kyc-mcp)](https://skills.sh/zcashswap/crypto-swap-no-kyc-mcp)
 
+<a href="https://turbo0.com/item/crypto-swap-no-kyc-mcp" target="_blank" rel="noopener noreferrer">
+  <img src="https://img.turbo0.com/badge-listed-light.svg" alt="Listed on Turbo0" height="54" style="height: 54px; width: auto;" />
+</a>
+
 ## License
 
 MIT
